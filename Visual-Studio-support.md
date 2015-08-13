@@ -1,5 +1,6 @@
 #### Visual Studio 2015
-- The release candidate is available for preview, but not recommended at this time.
+- The RTM (released to manufacturer) has been tested by numerous members and has no issues.
+- [Visual Studio 2015 Community Edition] (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs#d-community) is free for individuals and small teams.
 
 #### Visual Studio 2013
 - **recommended IDE**
